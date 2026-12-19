@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="assets/css/site.css">
   <style>
     .logo-grid { display: grid; gap: 1.5rem; }
-    .logo-card { display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: 2rem; align-items: start; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
+    .logo-card { scroll-margin-top: 92px; display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: 2rem; align-items: start; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
     .logo-art { background: #fff; border-radius: 18px; aspect-ratio: 1; display: grid; place-items: center; padding: 1rem; border: 1px solid var(--line); position: sticky; top: 90px; }
     .logo-art img, .logo-art svg { width: 100%; height: 100%; object-fit: contain; }
     .logo-num { font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); margin-bottom: .3rem; }
@@ -42,7 +42,7 @@
     .summary th, .summary td { text-align: left; padding: .65rem .9rem; border-bottom: 1px solid var(--line); }
     .summary th { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
     .table-wrap { overflow-x: auto; }
-    @media (max-width: 560px) { .summary th:nth-child(2), .summary td:nth-child(2) { display: none; } .summary th, .summary td { padding: .6rem .5rem; } }
+    @media (max-width: 560px) { .logo-card { scroll-margin-top: 142px; } .summary th:nth-child(2), .summary td:nth-child(2) { display: none; } .summary th, .summary td { padding: .6rem .5rem; } }
     @media (max-width: 760px) { .logo-card { grid-template-columns: 1fr; } .logo-art { position: static; max-width: 340px; width: 100%; margin-inline: auto; } }
     @media (orientation: landscape) and (max-height: 520px) { .logo-card { grid-template-columns: 200px 1fr; } .logo-art { position: static; } }
   </style>
@@ -61,17 +61,21 @@
   <main id="main" class="page">
     <div class="wrap">
       <p class="eyebrow">For decision · not linked from the main site</p>
-      <h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">Batik logo options</h1>
-      <p class="lede">Nine directions for the PythonAsia 2027 mark, each deliberately unlike the others: the current tile rosette, five generated with Canva, and three drawn by hand as SVG without Canva. Each card says plainly how strongly it signals Asia and the Pacific, and how to make that signal stronger.</p>
+      <h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">Logo options</h1>
+      <p class="lede">Twelve directions for PythonAsia 2027. The nine batik-led options remain below; <a href="#open-table">three new Singapore host-edition marks</a> test a simpler idea, an explicit wordmark and a 20 px icon.</p>
       <div class="note">
-        <p><strong>No snakes.</strong> Python is named after <em>Monty Python's Flying Circus</em>, not the reptile (<a href="https://docs.python.org/3/faq/general.html#why-is-it-called-python">Python FAQ</a>). So apart from the official Python Software Foundation logo, these options use the Monty Python foot or a silly-walking boot. That foot began as Cupid's foot in Bronzino's <em>An Allegory with Venus and Cupid</em> (c. 1545), which Terry Gilliam animated for the show (<a href="https://news.artnet.com/art-world/art-bites-bronzino-monty-python-stamping-foot-2565784">Artnet</a>). Our feet are original, stylised drawings, never copies of the Monty Python artwork.</p>
+        <p><strong>No snakes.</strong> Python is named after <em>Monty Python's Flying Circus</em>, not the reptile (<a href="https://docs.python.org/3/faq/general.html#why-is-it-called-python">Python FAQ</a>). Where shown, the foot or boot is a Monty Python reference. The new options take a different route. The Monty Python foot began as Cupid's foot in Bronzino's <em>An Allegory with Venus and Cupid</em> (c. 1545), which Terry Gilliam animated for the show (<a href="https://news.artnet.com/art-world/art-bites-bronzino-monty-python-stamping-foot-2565784">Artnet</a>). Our feet are original, stylised drawings, never copies of the Monty Python artwork.</p>
         <p><strong>On batik.</strong> Batik is a living heritage, recognised by UNESCO for Indonesia and practised across Malaysia, Singapore, Sri Lanka and beyond. Whichever direction we choose, we should name the motif it comes from, credit its origins, and ideally invite batik artists from the community to refine the final mark.</p>
+      </div>
+      <div class="note">
+        <p><strong>Design review.</strong> Keep the tile rosette as the benchmark for small sizes: its outline and four petals still read at 20 px. Keep Canting line and Orchid boot as illustration ideas; on the favicon their thin lines and textile detail largely disappear. Patchwork of Asia and Ceplok footsteps have more to offer as patterns than as standalone marks. The gallery’s regional-signal labels reward backstory; the mark itself still has to read before anyone reads the card. Use a simple Singapore host-edition mark with a full conference lockup, and let the visual programme carry the cultural detail.</p>
+        <p><strong>Recommendation.</strong> Open Table is my pick. It comes from this site’s hawker-table story and makes room for one more guest. Orchid Prompt is the alternative if the host-city and code references need to land faster.</p>
       </div>
       <div class="table-wrap">
       <table class="summary">
         <caption class="visually-hidden">Summary of logo options</caption>
         <thead><tr><th scope="col">Option</th><th scope="col">Made with</th><th scope="col">Asia &amp; Pacific signal</th><th scope="col">Monty Python cue</th></tr></thead>
-        <tbody><tr><td><a href="#current">Tile rosette (current)</a></td><td>Hand-coded SVG</td><td><span class="pill pill--medium">Medium</span></td><td>None</td></tr><tr><td><a href="#canting">Canting line</a></td><td>Generated with Canva</td><td><span class="pill pill--strong">Strong</span></td><td>Foot or boot</td></tr><tr><td><a href="#parang">Parang footsteps</a></td><td>Generated with Canva</td><td><span class="pill pill--medium">Medium</span></td><td>Foot or boot</td></tr><tr><td><a href="#orchid">Orchid boot</a></td><td>Generated with Canva</td><td><span class="pill pill--strong">Strong</span></td><td>Foot or boot</td></tr><tr><td><a href="#mendung">Mega mendung</a></td><td>Generated with Canva</td><td><span class="pill pill--medium">Medium</span></td><td>None</td></tr><tr><td><a href="#patchwork">Patchwork of Asia</a></td><td>Generated with Canva</td><td><span class="pill pill--strong">Strong</span></td><td>Foot or boot</td></tr><tr><td><a href="#truntum">Truntum stars</a></td><td>Hand-coded SVG (no Canva)</td><td><span class="pill pill--light">Light</span></td><td>None</td></tr><tr><td><a href="#monogram">pa27 batik monogram</a></td><td>Hand-coded SVG (no Canva)</td><td><span class="pill pill--light">Light</span></td><td>None</td></tr><tr><td><a href="#ceplok">Ceplok footsteps</a></td><td>Hand-coded SVG (no Canva)</td><td><span class="pill pill--medium">Medium</span></td><td>Foot or boot</td></tr></tbody>
+        <tbody><tr><td><a href="#current">Tile rosette (current)</a></td><td>Hand-coded SVG</td><td><span class="pill pill--medium">Medium</span></td><td>None</td></tr><tr><td><a href="#canting">Canting line</a></td><td>Generated with Canva</td><td><span class="pill pill--strong">Strong</span></td><td>Foot or boot</td></tr><tr><td><a href="#parang">Parang footsteps</a></td><td>Generated with Canva</td><td><span class="pill pill--medium">Medium</span></td><td>Foot or boot</td></tr><tr><td><a href="#orchid">Orchid boot</a></td><td>Generated with Canva</td><td><span class="pill pill--strong">Strong</span></td><td>Foot or boot</td></tr><tr><td><a href="#mendung">Mega mendung</a></td><td>Generated with Canva</td><td><span class="pill pill--medium">Medium</span></td><td>None</td></tr><tr><td><a href="#patchwork">Patchwork of Asia</a></td><td>Generated with Canva</td><td><span class="pill pill--strong">Strong</span></td><td>Foot or boot</td></tr><tr><td><a href="#truntum">Truntum stars</a></td><td>Hand-coded SVG (no Canva)</td><td><span class="pill pill--light">Light</span></td><td>None</td></tr><tr><td><a href="#monogram">pa27 batik monogram</a></td><td>Hand-coded SVG (no Canva)</td><td><span class="pill pill--light">Light</span></td><td>None</td></tr><tr><td><a href="#ceplok">Ceplok footsteps</a></td><td>Hand-coded SVG (no Canva)</td><td><span class="pill pill--medium">Medium</span></td><td>Foot or boot</td></tr><tr><td><a href="#open-table">Open Table</a></td><td>Hand-coded SVG</td><td><span class="pill pill--medium">Medium</span></td><td>None</td></tr><tr><td><a href="#orchid-prompt">Orchid Prompt</a></td><td>Hand-coded SVG</td><td><span class="pill pill--medium">Medium</span></td><td>None</td></tr><tr><td><a href="#straits-exchange">Straits Exchange</a></td><td>Hand-coded SVG</td><td><span class="pill pill--medium">Medium</span></td><td>None</td></tr></tbody>
       </table>
       </div>
       <div class="logo-grid">
@@ -247,6 +251,54 @@
     <p><strong>Why it works.</strong> Playful, with a clear Monty Python foot link, and it works best as a repeating pattern.</p>
     <p><strong>Watch out.</strong> As a single icon it is less distinctive than as a pattern.</p>
     <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/ceplok.svg" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/ceplok.svg" alt="" class="tiny"></span></div>
+  </div>
+</article>
+<article class="logo-card" id="open-table">
+  <div class="logo-art"><img src="assets/logos/open-table-lockup.svg" alt="Open Table with PythonAsia 2027 Singapore wordmark" loading="lazy"></div>
+  <div class="logo-body">
+    <p class="logo-num">Option 10 · Hand-coded SVG · Recommended</p>
+    <h2>Open Table</h2>
+    <p><strong>The idea.</strong> Two arcs surround a shared tabletop, with a clear opening for one more person. It takes the Singapore hawker-table scene on the home page and turns it into a mark.</p>
+    <div class="asia asia--medium">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Medium</span></p>
+      <p>The hawker table grounds the story in the host city. The opening says that the gathering belongs to everyone who comes, without assigning one motif to each community.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Use the open circle as a frame for community photographs and session tracks, rather than adding detail to the mark.</p>
+    </div>
+    <p><strong>Why it works.</strong> The closest fit to “many cultures, one warm table.” The open shape carries at 20 px and can be printed in one ink. The lockup names the host outright.</p>
+    <p><strong>Watch out.</strong> Without the wordmark, some people will see an open circle rather than a table. Use the lockup on first contact.</p>
+    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/open-table-mark.svg" class="tiny" width="32" height="32" alt="32 pixels"></span><span class="s20"><img src="assets/logos/open-table-mark.svg" class="tiny" width="20" height="20" alt="20 pixels"></span></div>
+  </div>
+</article>
+<article class="logo-card" id="orchid-prompt">
+  <div class="logo-art"><img src="assets/logos/orchid-prompt-lockup.svg" alt="Orchid Prompt with PythonAsia 2027 Singapore wordmark" loading="lazy"></div>
+  <div class="logo-body">
+    <p class="logo-num">Option 11 · Hand-coded SVG</p>
+    <h2>Orchid Prompt</h2>
+    <p><strong>The idea.</strong> An original orchid silhouette with a terminal chevron and cursor cut through the centre. The reference is Singapore’s orchid, not a botanical drawing or an official emblem.</p>
+    <div class="asia asia--medium">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Medium</span></p>
+      <p>The flower gives the host a recognisable cue. The terminal prompt is a shared language for developers across the region; the mark does not try to depict the whole region.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Pair the orchid with the full conference name and use the prompt motif for labels, signs and speaker slides.</p>
+    </div>
+    <p><strong>Why it works.</strong> The strongest immediate Singapore-plus-code pairing. It has no texture or fine outline, and works as a single solid ink.</p>
+    <p><strong>Watch out.</strong> At 20 px the flower comes through before the cursor. Flowers are common in event branding, so line the mark up against nearby conference identities before adoption.</p>
+    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/orchid-prompt-mark.svg" class="tiny" width="32" height="32" alt="32 pixels"></span><span class="s20"><img src="assets/logos/orchid-prompt-mark.svg" class="tiny" width="20" height="20" alt="20 pixels"></span></div>
+  </div>
+</article>
+<article class="logo-card" id="straits-exchange">
+  <div class="logo-art"><img src="assets/logos/straits-exchange-lockup.svg" alt="Straits Exchange with PythonAsia 2027 Singapore wordmark" loading="lazy"></div>
+  <div class="logo-body">
+    <p class="logo-num">Option 12 · Hand-coded SVG</p>
+    <h2>Straits Exchange</h2>
+    <p><strong>The idea.</strong> Two banks form an open diagonal channel, with an amber meeting point between them. The shapes suggest Singapore’s connection to the region by water; they are not a map.</p>
+    <div class="asia asia--medium">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Medium</span></p>
+      <p>The channel points both ways. It frames Singapore as a host on a route between communities, rather than as the centre of a map of Asia and the Pacific.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Extend the channel as a two-way graphic for the programme and wayfinding, with labels that name the participating communities.</p>
+    </div>
+    <p><strong>Why it works.</strong> Wide, clean geometry stays sharp when reduced. The channel gives motion and signage a simple shape to build on.</p>
+    <p><strong>Watch out.</strong> The most abstract of the three. Without “Singapore” in the lockup it can read as a transport or technology brand.</p>
+    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/straits-exchange-mark.svg" class="tiny" width="32" height="32" alt="32 pixels"></span><span class="s20"><img src="assets/logos/straits-exchange-mark.svg" class="tiny" width="20" height="20" alt="20 pixels"></span></div>
   </div>
 </article>
       </div>
