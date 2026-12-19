@@ -1,0 +1,27 @@
+# PythonAsia 2027 · Singapore
+
+Website for **PythonAsia 2027**, the regional Python conference for Asia and the Pacific, held in Singapore in June 2027. Co-organised by the [Python Asia Organization](https://pythonasia.org) and [Python User Group Singapore](https://pycon.sg).
+
+Live on GitHub Pages: https://gisc.github.io/pythonasia27/
+
+## Structure
+
+| Path | What it is |
+| --- | --- |
+| `index.html` | Single-page home: hero, homecoming story and timeline, theme, region, programme, inclusion, Singapore + SG62, get involved, organisers, FAQ |
+| `code-of-conduct.html` | Code of Conduct and accessibility commitments |
+| `404.html` | Friendly not-found page |
+| `assets/css/site.css` | All styles and design tokens |
+| `assets/js/site.js` | Mobile nav, reading preferences (larger text, reduce motion), scroll reveal |
+| `assets/brand/` | `mark.svg` (tile-rosette logomark), `sg62.svg` (SG62 community badge) |
+| `assets/img/` | Illustrations generated with Canva, exported as WebP |
+| `docs/DESIGN.md` | Research notes and design decisions |
+| `experiments/` | Earlier explorations, not used by the site |
+
+Plain HTML, CSS and JS: no build step. Open `index.html` locally or run `python3 -m http.server`.
+
+## Updating
+
+- **Dates and venue:** search `index.html` for "dates to be announced" and "To be announced".
+- **CfP, tickets, financial aid links:** the "Get involved" cards currently point to pythonasia.org and pycon.sg.
+- **SG62:** `assets/brand/sg62.svg` is a community celebration badge. If an official SG62 logo is released, check its usage guidelines before swapping it in.

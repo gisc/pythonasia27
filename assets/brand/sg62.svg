@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="sgt sgd">
+  <title id="sgt">SG62</title>
+  <desc id="sgd">Community badge celebrating Singapore's 62nd birthday in 2027: a red ring with a heart and the text SG62.</desc>
+  <defs>
+    <path id="arcTop" d="M27,100 A73,73 0 0 1 173,100"/>
+    <path id="arcBot" d="M18,100 A82,82 0 0 0 182,100"/>
+  </defs>
+  <circle cx="100" cy="100" r="96" fill="#E0322E"/>
+  <circle cx="100" cy="100" r="91" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+  <circle cx="100" cy="100" r="62" fill="#fff"/>
+  <text font-family="'Plus Jakarta Sans',Arial,sans-serif" font-size="14" font-weight="800" letter-spacing="4" fill="#fff"><textPath href="#arcTop" startOffset="50%" text-anchor="middle">HAPPY BIRTHDAY</textPath></text>
+  <text font-family="'Plus Jakarta Sans',Arial,sans-serif" font-size="11.5" font-weight="800" letter-spacing="2.2" fill="#fff"><textPath href="#arcBot" startOffset="50%" text-anchor="middle">SINGAPORE · 1965–2027</textPath></text>
+  <path d="M100 76 C92 64 74 66 74 82 C74 94 88 102 100 112 C112 102 126 94 126 82 C126 66 108 64 100 76Z" fill="#E0322E"/>
+  <text x="100" y="140" text-anchor="middle" font-family="'Plus Jakarta Sans',Arial,sans-serif" font-size="30" font-weight="800" fill="#1D2B36" letter-spacing="1">SG62</text>
+</svg>
