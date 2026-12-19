@@ -12,20 +12,39 @@
   <link rel="stylesheet" href="assets/css/site.css">
   <style>
     .logo-grid { display: grid; gap: 1.5rem; }
-    .logo-card { display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: 2rem; align-items: center; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
-    .logo-art { background: #fff; border-radius: 18px; aspect-ratio: 1; display: grid; place-items: center; padding: 1rem; border: 1px solid var(--line); }
+    .logo-card { display: grid; grid-template-columns: minmax(220px, 340px) 1fr; gap: 2rem; align-items: start; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.5rem; }
+    .logo-art { background: #fff; border-radius: 18px; aspect-ratio: 1; display: grid; place-items: center; padding: 1rem; border: 1px solid var(--line); position: sticky; top: 90px; }
     .logo-art img, .logo-art svg { width: 100%; height: 100%; object-fit: contain; }
     .logo-num { font-size: .78rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: var(--teal); margin-bottom: .3rem; }
     .logo-body h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
     .logo-body p { color: var(--ink-soft); }
     .logo-body strong { color: var(--ink); }
+    .asia { border-radius: 14px; padding: 1rem 1.2rem; margin: 0 0 1rem; background: var(--teal-soft); border-left: 6px solid var(--teal); }
+    .asia p { color: var(--ink); margin-bottom: .6rem; }
+    .asia p:last-child { margin-bottom: 0; }
+    .asia-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem; align-items: center; }
+    .asia-label { font-weight: 800; letter-spacing: .08em; text-transform: uppercase; font-size: .8rem; color: var(--teal); }
+    .asia-level, .pill { font-size: .75rem; font-weight: 800; padding: .2rem .65rem; border-radius: 999px; background: var(--teal); color: #fff; white-space: nowrap; }
+    .asia--medium { background: var(--saffron-soft); border-left-color: var(--saffron); }
+    .asia--medium .asia-label { color: #8a5b00; }
+    .asia--medium .asia-level, .pill--medium { background: #8a5b00; }
+    .asia--light { background: var(--terracotta-soft); border-left-color: var(--terracotta); }
+    .asia--light .asia-label { color: var(--terracotta); }
+    .asia--light .asia-level, .pill--light { background: var(--terracotta); }
+    .asia-grow { font-size: .95rem; }
     .sizes { display: flex; align-items: center; gap: 1rem; font-size: .85rem; font-weight: 700; color: var(--ink-soft); margin-top: .5rem; }
     .sizes .s32, .sizes .s32 img, .sizes .s32 svg { width: 32px; height: 32px; display: inline-block; }
     .sizes .s20, .sizes .s20 img, .sizes .s20 svg { width: 20px; height: 20px; display: inline-block; }
     .tiny-wrap, .tiny { display: inline-block; }
-    .note { background: var(--saffron-soft); border-left: 6px solid var(--saffron); border-radius: var(--radius-sm); padding: 1rem 1.3rem; margin-bottom: 2rem; }
-    @media (max-width: 760px) { .logo-card { grid-template-columns: 1fr; } .logo-art { max-width: 340px; width: 100%; margin-inline: auto; } }
-    @media (orientation: landscape) and (max-height: 520px) { .logo-card { grid-template-columns: 220px 1fr; } }
+    .note { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius-sm); padding: 1rem 1.3rem; margin-bottom: 1rem; }
+    .note p { margin: 0 0 .5rem; } .note p:last-child { margin: 0; }
+    .summary { width: 100%; border-collapse: collapse; margin: 1.5rem 0 2.5rem; background: var(--paper); border-radius: var(--radius-sm); overflow: hidden; font-size: .95rem; }
+    .summary th, .summary td { text-align: left; padding: .65rem .9rem; border-bottom: 1px solid var(--line); }
+    .summary th { font-size: .75rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); }
+    .table-wrap { overflow-x: auto; }
+    @media (max-width: 560px) { .summary th:nth-child(2), .summary td:nth-child(2) { display: none; } .summary th, .summary td { padding: .6rem .5rem; } }
+    @media (max-width: 760px) { .logo-card { grid-template-columns: 1fr; } .logo-art { position: static; max-width: 340px; width: 100%; margin-inline: auto; } }
+    @media (orientation: landscape) and (max-height: 520px) { .logo-card { grid-template-columns: 200px 1fr; } .logo-art { position: static; } }
   </style>
 </head>
 <body>
@@ -43,51 +62,81 @@
     <div class="wrap">
       <p class="eyebrow">For decision · not linked from the main site</p>
       <h1 style="font-size:clamp(2.2rem,5vw,3.6rem)">Batik logo options</h1>
-      <p class="lede">Nine directions for the PythonAsia 2027 mark, each drawn from a different batik idea and deliberately unlike the others: the current tile rosette, five generated with Canva, and three drawn by hand as SVG without Canva.</p>
-      <div class="note"><p style="margin:0"><strong>On batik.</strong> Batik is a living heritage, recognised by UNESCO for Indonesia and also practised in Malaysia, Singapore and beyond. Whichever direction we pick, we should name the motif it comes from, credit its origins, and ideally ask batik artists in the community to refine the final mark.</p></div>
+      <p class="lede">Nine directions for the PythonAsia 2027 mark, each deliberately unlike the others: the current tile rosette, five generated with Canva, and three drawn by hand as SVG without Canva. Each card says plainly how strongly it signals Asia and the Pacific, and how to make that signal stronger.</p>
+      <div class="note">
+        <p><strong>No snakes.</strong> Python is named after <em>Monty Python's Flying Circus</em>, not the reptile (<a href="https://docs.python.org/3/faq/general.html#why-is-it-called-python">Python FAQ</a>). So apart from the official Python Software Foundation logo, these options use the Monty Python foot or a silly-walking boot. That foot began as Cupid's foot in Bronzino's <em>An Allegory with Venus and Cupid</em> (c. 1545), which Terry Gilliam animated for the show (<a href="https://news.artnet.com/art-world/art-bites-bronzino-monty-python-stamping-foot-2565784">Artnet</a>). Our feet are original, stylised drawings, never copies of the Monty Python artwork.</p>
+        <p><strong>On batik.</strong> Batik is a living heritage, recognised by UNESCO for Indonesia and practised across Malaysia, Singapore, Sri Lanka and beyond. Whichever direction we choose, we should name the motif it comes from, credit its origins, and ideally invite batik artists from the community to refine the final mark.</p>
+      </div>
+      <div class="table-wrap">
+      <table class="summary">
+        <caption class="visually-hidden">Summary of logo options</caption>
+        <thead><tr><th scope="col">Option</th><th scope="col">Made with</th><th scope="col">Asia &amp; Pacific signal</th><th scope="col">Monty Python cue</th></tr></thead>
+        <tbody><tr><td><a href="#current">Tile rosette (current)</a></td><td>Hand-coded SVG</td><td><span class="pill pill--medium">Medium</span></td><td>None</td></tr><tr><td><a href="#canting">Canting line</a></td><td>Generated with Canva</td><td><span class="pill pill--strong">Strong</span></td><td>Foot or boot</td></tr><tr><td><a href="#parang">Parang footsteps</a></td><td>Generated with Canva</td><td><span class="pill pill--medium">Medium</span></td><td>Foot or boot</td></tr><tr><td><a href="#orchid">Orchid boot</a></td><td>Generated with Canva</td><td><span class="pill pill--strong">Strong</span></td><td>Foot or boot</td></tr><tr><td><a href="#mendung">Mega mendung</a></td><td>Generated with Canva</td><td><span class="pill pill--medium">Medium</span></td><td>None</td></tr><tr><td><a href="#patchwork">Patchwork of Asia</a></td><td>Generated with Canva</td><td><span class="pill pill--strong">Strong</span></td><td>Foot or boot</td></tr><tr><td><a href="#truntum">Truntum stars</a></td><td>Hand-coded SVG (no Canva)</td><td><span class="pill pill--light">Light</span></td><td>None</td></tr><tr><td><a href="#monogram">pa27 batik monogram</a></td><td>Hand-coded SVG (no Canva)</td><td><span class="pill pill--light">Light</span></td><td>None</td></tr><tr><td><a href="#ceplok">Ceplok footsteps</a></td><td>Hand-coded SVG (no Canva)</td><td><span class="pill pill--medium">Medium</span></td><td>Foot or boot</td></tr></tbody>
+      </table>
+      </div>
       <div class="logo-grid">
 <article class="logo-card" id="current">
   <div class="logo-art"><img src="assets/brand/mark.svg" alt="Tile rosette (current) logo option" loading="lazy"></div>
   <div class="logo-body">
     <p class="logo-num">Option 01 · Hand-coded SVG · in use on the site now</p>
     <h2>Tile rosette (current)</h2>
-    <p><strong>The idea.</strong> Four petals in Python blue and saffron around a terracotta centre, framed like a single Peranakan tile. Its four-petal layout echoes the kawung batik motif.</p>
-    <p><strong>Why it works.</strong> Ties directly to the site's signature tile and Singapore's Peranakan heritage. Simple enough to read at favicon size, and the petal colours nod to Python without copying its logo.</p>
-    <p><strong>Watch out.</strong> Quiet. It is more of a pattern than a story, and may feel generic without the wordmark next to it.</p>
+    <p><strong>The idea.</strong> Four petals in Python blue and saffron around a terracotta centre, framed like a single Peranakan tile. The four-petal layout echoes the kawung batik motif.</p>
+    <div class="asia asia--medium">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Medium</span></p>
+      <p>Peranakan culture is itself a regional blend: Chinese, Malay and Indonesian families who settled along the Straits of Malacca, in Singapore, Malaysia and Indonesia. Kawung is one of Java&#x27;s oldest batik patterns. The tile says &quot;made where cultures meet&quot; rather than naming one country.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Give the tile&#x27;s border a different motif from each past host country, so it reads as Asia rather than Singapore alone.</p>
+    </div>
+    <p><strong>Why it works.</strong> Ties directly to the site&#x27;s signature tile. Simple enough to read at favicon size, and the colours nod to Python without copying its logo.</p>
+    <p><strong>Watch out.</strong> Quiet. More of a pattern than a story, and it carries no Monty Python wink.</p>
     <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/brand/mark.svg" alt="" class="tiny"></span><span class="s20"><img src="assets/brand/mark.svg" alt="" class="tiny"></span></div>
   </div>
 </article>
 <article class="logo-card" id="canting">
-  <div class="logo-art"><img src="assets/logos/canva-canting.webp" alt="Canting line logo option" loading="lazy"></div>
+  <div class="logo-art"><img src="assets/logos/canva-canting-foot.webp" alt="Canting line logo option" loading="lazy"></div>
   <div class="logo-body">
     <p class="logo-num">Option 02 · Generated with Canva</p>
     <h2>Canting line</h2>
-    <p><strong>The idea.</strong> A copper canting (the wax pen used for hand-drawn batik) draws a single line that becomes a coiled snake, on an indigo cloth with wax-crackle texture.</p>
-    <p><strong>Why it works.</strong> Tells the clearest story: craft becomes code. It honours batik as a hand-made process, not just a surface pattern, which suits a community built by volunteers.</p>
-    <p><strong>Watch out.</strong> The most detailed option. It needs a simplified one-colour version for small sizes, lanyards and embroidery.</p>
-    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/canva-canting.webp" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/canva-canting.webp" alt="" class="tiny"></span></div>
+    <p><strong>The idea.</strong> A copper canting, the wax pen used for hand-drawn batik, draws a single unbroken line that becomes a bare foot stepping down, on indigo cloth with wax-crackle texture. A nod to the Monty Python foot that gave Python its name.</p>
+    <div class="asia asia--strong">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Strong</span></p>
+      <p>Wax-resist dyeing is a craft shared across Asia: batik tulis in Indonesia, Malaysia and Singapore, Sri Lankan batik, the indigo wax-resist of the Miao in southwest China, and rōketsuzome in Japan. The canting is the tool all of that handwork starts from, so the mark honours the whole region&#x27;s makers, not one flag.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Use the canting line as a motion graphic: the wax line draws the foot, then fills in with a different regional textile each year.</p>
+    </div>
+    <p><strong>Why it works.</strong> Tells the clearest story: craft becomes code, and a community draws its future by hand. Pairs Python&#x27;s real origin (the foot) with the region&#x27;s craft.</p>
+    <p><strong>Watch out.</strong> Detailed. It needs a simplified one-colour version for small sizes and embroidery.</p>
+    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/canva-canting-foot.webp" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/canva-canting-foot.webp" alt="" class="tiny"></span></div>
   </div>
 </article>
 <article class="logo-card" id="parang">
-  <div class="logo-art"><img src="assets/logos/canva-parang.webp" alt="Parang stripes logo option" loading="lazy"></div>
+  <div class="logo-art"><img src="assets/logos/canva-parang-steps.webp" alt="Parang footsteps logo option" loading="lazy"></div>
   <div class="logo-body">
     <p class="logo-num">Option 03 · Generated with Canva</p>
-    <h2>Parang stripes</h2>
-    <p><strong>The idea.</strong> The diagonal parang motif, one of the oldest batik patterns, with two of its S-curves turned into blue and yellow snakes on dark teal.</p>
-    <p><strong>Why it works.</strong> The most app-icon-ready option: bold, geometric and modern. Diagonal movement suggests momentum, fitting 'onward'.</p>
-    <p><strong>Watch out.</strong> Parang has royal associations in Javanese tradition; using it as a modern abstraction should be fine but is worth a check with Indonesian community friends.</p>
-    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/canva-parang.webp" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/canva-parang.webp" alt="" class="tiny"></span></div>
+    <h2>Parang footsteps</h2>
+    <p><strong>The idea.</strong> The diagonal bands of the parang batik motif, filled with trails of bare footprints in Python blue and saffron, all walking the same way.</p>
+    <div class="asia asia--medium">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Medium</span></p>
+      <p>Every PyCon APAC and PythonAsia was carried by delegations travelling across the region, from Tokyo to Manila to Yogyakarta. The footprints are those journeys; the parallel bands are many communities walking in step. Parang, one of the oldest Javanese patterns, means unbroken continuity, which suits a conference that has passed from country to country since 2010.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Colour each trail with a past host&#x27;s palette, or number the steps from 2010 to 2027.</p>
+    </div>
+    <p><strong>Why it works.</strong> The most app-icon-ready option: bold, geometric and modern, with a gentle Monty Python foot joke hidden in plain sight.</p>
+    <p><strong>Watch out.</strong> Parang carries royal associations in Javanese tradition, so check with Indonesian community friends before adopting it.</p>
+    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/canva-parang-steps.webp" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/canva-parang-steps.webp" alt="" class="tiny"></span></div>
   </div>
 </article>
 <article class="logo-card" id="orchid">
-  <div class="logo-art"><img src="assets/logos/canva-orchid.webp" alt="Orchid and snakes logo option" loading="lazy"></div>
+  <div class="logo-art"><img src="assets/logos/canva-orchid-boot.webp" alt="Orchid boot logo option" loading="lazy"></div>
   <div class="logo-body">
     <p class="logo-num">Option 04 · Generated with Canva</p>
-    <h2>Orchid and snakes</h2>
-    <p><strong>The idea.</strong> Singapore's national flower, the Vanda Miss Joaquim orchid, painted in Nanyang batik style, with its stems curling into two snakes.</p>
-    <p><strong>Why it works.</strong> Most clearly Singaporean without the skyline, and a nod to Singapore's own batik painting tradition. Warm, graceful and celebratory, which pairs well with SG62.</p>
-    <p><strong>Watch out.</strong> Illustrative rather than iconic; hard to shrink. Better as a hero emblem, poster or T-shirt art than as the main logo.</p>
-    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/canva-orchid.webp" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/canva-orchid.webp" alt="" class="tiny"></span></div>
+    <h2>Orchid boot</h2>
+    <p><strong>The idea.</strong> A boot painted in Nanyang batik style, covered in Vanda Miss Joaquim orchids, caught mid-stride in a very silly walk.</p>
+    <div class="asia asia--strong">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Strong</span></p>
+      <p>Nanyang art is Singapore and Malaysia&#x27;s own movement that blended Chinese ink traditions with Southeast Asian life, and batik painting grew out of it in Penang and Singapore. Orchids grow wild from the Himalayas to Papua; Vanda Miss Joaquim is Singapore&#x27;s national flower. The silly walk is Monty Python, the reason Python has its name.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> For the wider Pacific, let petals from other national flowers of the region (sampaguita, mugunghwa, sakura, plum blossom, lotus) fly from the boot.</p>
+    </div>
+    <p><strong>Why it works.</strong> Warm, funny and clearly from Singapore without the skyline. Pairs naturally with SG62.</p>
+    <p><strong>Watch out.</strong> Illustrative rather than iconic, so hard to shrink. Best as poster, T-shirt or hero art.</p>
+    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/canva-orchid-boot.webp" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/canva-orchid-boot.webp" alt="" class="tiny"></span></div>
   </div>
 </article>
 <article class="logo-card" id="mendung">
@@ -96,20 +145,30 @@
     <p class="logo-num">Option 05 · Generated with Canva</p>
     <h2>Mega mendung</h2>
     <p><strong>The idea.</strong> Layered cloud contours from the Cirebon mega mendung motif, in deepening blues, rising around a small yellow sun.</p>
-    <p><strong>Why it works.</strong> Reads as clouds, waves and a sunrise at once: communities across the sea gathering under one sky. Calm, strong silhouette and easy to animate.</p>
-    <p><strong>Watch out.</strong> No Python cue apart from the colours, and the centre can read as an eye. It would need the wordmark to carry the name.</p>
+    <div class="asia asia--medium">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Medium</span></p>
+      <p>Mega mendung is itself a story of regional exchange: a Javanese batik shaped by the cloud motifs that Chinese traders and settlers brought to Cirebon&#x27;s port. Clouds and waves also cross every sea between our communities; the sun rising in the middle is the gathering.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Tell the Cirebon-China story alongside it, and add the wordmark, because no Python or foot cue appears in the mark itself.</p>
+    </div>
+    <p><strong>Why it works.</strong> Calm, strong silhouette, easy to animate as rolling clouds.</p>
+    <p><strong>Watch out.</strong> The centre can read as an eye, and it is the only option without any Python cue.</p>
     <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/canva-mendung.webp" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/canva-mendung.webp" alt="" class="tiny"></span></div>
   </div>
 </article>
 <article class="logo-card" id="patchwork">
-  <div class="logo-art"><img src="assets/logos/canva-patchwork.webp" alt="Patchwork of Asia logo option" loading="lazy"></div>
+  <div class="logo-art"><img src="assets/logos/canva-patchwork-foot.webp" alt="Patchwork of Asia logo option" loading="lazy"></div>
   <div class="logo-body">
     <p class="logo-num">Option 06 · Generated with Canva</p>
     <h2>Patchwork of Asia</h2>
-    <p><strong>The idea.</strong> A circle stitched from textile patterns across the region (batik, ikat, songket, kawung, seigaiha waves, bojagi blocks), with two snakes in negative space.</p>
-    <p><strong>Why it works.</strong> The most literal expression of 'innovation meets cultures': many traditions, one community. Joyful, and each patch can become its own sticker or badge.</p>
-    <p><strong>Watch out.</strong> Busy at small sizes, and choosing which cultures appear needs care so no community feels left out.</p>
-    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/canva-patchwork.webp" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/canva-patchwork.webp" alt="" class="tiny"></span></div>
+    <p><strong>The idea.</strong> A circle stitched from textile patterns of the region, with a large footprint pressed into its centre like a stamp.</p>
+    <div class="asia asia--strong">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Strong</span></p>
+      <p>The most literal expression of &quot;innovation meets cultures&quot;: batik and kawung (Indonesia, Malaysia, Singapore), ikat (Indonesia, the Philippines), songket (Malaysia, Brunei, Indonesia), seigaiha waves (Japan) and bojagi blocks (Korea), held together by one footprint: a single community standing on many traditions.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Choose the patches with each country&#x27;s community, and add Pacific tapa and South Asian block print so no one feels left out.</p>
+    </div>
+    <p><strong>Why it works.</strong> Joyful and modular: each patch can become its own sticker, lanyard or room sign.</p>
+    <p><strong>Watch out.</strong> Busy at small sizes, and the choice of patches needs care and consultation.</p>
+    <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/canva-patchwork-foot.webp" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/canva-patchwork-foot.webp" alt="" class="tiny"></span></div>
   </div>
 </article>
 <article class="logo-card" id="truntum">
@@ -117,9 +176,14 @@
   <div class="logo-body">
     <p class="logo-num">Option 07 · Hand-coded SVG (no Canva)</p>
     <h2>Truntum stars</h2>
-    <p><strong>The idea.</strong> The truntum motif of small star-flowers on indigo, traditionally worn by parents at weddings and meaning love that blossoms again. A saffron and blue bloom sits at the centre.</p>
-    <p><strong>Why it works.</strong> Its meaning fits a homecoming after a long pause: a community's love rekindled. Rings of stars also read as many communities around one gathering.</p>
-    <p><strong>Watch out.</strong> Subtle meaning that needs telling. Without the story it looks like a night sky.</p>
+    <p><strong>The idea.</strong> The truntum motif of small star-flowers on indigo, with a saffron and blue bloom at the centre.</p>
+    <div class="asia asia--light">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Light</span></p>
+      <p>Truntum comes from Surakarta, Java, where parents wear it at weddings: it means love that blossoms again. Here it stands for a homecoming after a pause, and the rings of stars are the communities of Asia and the Pacific circling one gathering. The outer ring has 16 stars and the inner 10: room for every community to claim one.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Give each star the colours of a specific community (PyCon JP, PyCon KR, PythonPH and so on) on the website version.</p>
+    </div>
+    <p><strong>Why it works.</strong> A heartfelt meaning that fits a revival and a reunion.</p>
+    <p><strong>Watch out.</strong> Without the story it looks like a night sky, and it has no Python or foot cue.</p>
     <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/truntum.svg" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/truntum.svg" alt="" class="tiny"></span></div>
   </div>
 </article>
@@ -139,39 +203,49 @@
     <p class="logo-num">Option 08 · Hand-coded SVG (no Canva)</p>
     <h2>pa27 batik monogram</h2>
     <p><strong>The idea.</strong> A typographic monogram where each letter is filled with a different isen-isen, the small filler patterns of batik: stripes, cecek dots and sisik scales.</p>
-    <p><strong>Why it works.</strong> The most flexible for a design system: works as a wordmark, a favicon ('pa') and on merchandise, and the fills can rotate between editions.</p>
-    <p><strong>Watch out.</strong> Leans more on type than culture. The fills disappear at very small sizes, so the shapes alone must carry it.</p>
+    <div class="asia asia--light">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Light</span></p>
+      <p>Isen-isen are the shared alphabet of Southeast Asian batik, and the scale pattern also echoes Japan&#x27;s seigaiha waves. The fills are designed to rotate: a future edition hosted elsewhere could swap in its own textiles, so the monogram travels with the conference.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Fill the letters with one pattern from each of three host countries, chosen with those communities.</p>
+    </div>
+    <p><strong>Why it works.</strong> The most flexible for a design system: wordmark, favicon (&quot;pa&quot;) and merchandise from one idea.</p>
+    <p><strong>Watch out.</strong> Leans on type more than culture, and the fills vanish at very small sizes.</p>
     <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><span class="tiny-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="pa27 batik monogram"><title>pa27 batik monogram</title>
 <defs>
-<pattern id="t-cecek" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#C24A35"/><circle cx="5" cy="5" r="1.6" fill="#FCE7B2"/></pattern>
-<pattern id="t-sisik" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" fill="#0F6E6E"/><path d="M0 10 A8 8 0 0 1 16 10" fill="none" stroke="#D5ECE8" stroke-width="1.6"/></pattern>
-<pattern id="t-garis" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#3670A0"/><rect width="3" height="8" fill="#F2B632"/></pattern>
+<pattern id="t1-cecek" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#C24A35"/><circle cx="5" cy="5" r="1.6" fill="#FCE7B2"/></pattern>
+<pattern id="t1-sisik" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" fill="#0F6E6E"/><path d="M0 10 A8 8 0 0 1 16 10" fill="none" stroke="#D5ECE8" stroke-width="1.6"/></pattern>
+<pattern id="t1-garis" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#3670A0"/><rect width="3" height="8" fill="#F2B632"/></pattern>
 </defs>
 <rect x="6" y="6" width="228" height="188" rx="34" fill="#FBF6EC" stroke="#1D2B36" stroke-width="4"/>
-<text x="120" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans','Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="92" letter-spacing="-4" fill="url(#t-garis)" stroke="#1D2B36" stroke-width="3">pa</text>
-<text x="122" y="172" text-anchor="end" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#t-cecek)" stroke="#1D2B36" stroke-width="2.5">2</text>
-<text x="120" y="172" text-anchor="start" dx="2" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#t-sisik)" stroke="#1D2B36" stroke-width="2.5">7</text>
+<text x="120" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans','Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="92" letter-spacing="-4" fill="url(#t1-garis)" stroke="#1D2B36" stroke-width="3">pa</text>
+<text x="122" y="172" text-anchor="end" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#t1-cecek)" stroke="#1D2B36" stroke-width="2.5">2</text>
+<text x="120" y="172" text-anchor="start" dx="2" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#t1-sisik)" stroke="#1D2B36" stroke-width="2.5">7</text>
 </svg></span></span><span class="s20"><span class="tiny-wrap"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img" aria-label="pa27 batik monogram"><title>pa27 batik monogram</title>
 <defs>
-<pattern id="t-cecek" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#C24A35"/><circle cx="5" cy="5" r="1.6" fill="#FCE7B2"/></pattern>
-<pattern id="t-sisik" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" fill="#0F6E6E"/><path d="M0 10 A8 8 0 0 1 16 10" fill="none" stroke="#D5ECE8" stroke-width="1.6"/></pattern>
-<pattern id="t-garis" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#3670A0"/><rect width="3" height="8" fill="#F2B632"/></pattern>
+<pattern id="t2-cecek" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#C24A35"/><circle cx="5" cy="5" r="1.6" fill="#FCE7B2"/></pattern>
+<pattern id="t2-sisik" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" fill="#0F6E6E"/><path d="M0 10 A8 8 0 0 1 16 10" fill="none" stroke="#D5ECE8" stroke-width="1.6"/></pattern>
+<pattern id="t2-garis" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#3670A0"/><rect width="3" height="8" fill="#F2B632"/></pattern>
 </defs>
 <rect x="6" y="6" width="228" height="188" rx="34" fill="#FBF6EC" stroke="#1D2B36" stroke-width="4"/>
-<text x="120" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans','Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="92" letter-spacing="-4" fill="url(#t-garis)" stroke="#1D2B36" stroke-width="3">pa</text>
-<text x="122" y="172" text-anchor="end" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#t-cecek)" stroke="#1D2B36" stroke-width="2.5">2</text>
-<text x="120" y="172" text-anchor="start" dx="2" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#t-sisik)" stroke="#1D2B36" stroke-width="2.5">7</text>
+<text x="120" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans','Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="92" letter-spacing="-4" fill="url(#t2-garis)" stroke="#1D2B36" stroke-width="3">pa</text>
+<text x="122" y="172" text-anchor="end" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#t2-cecek)" stroke="#1D2B36" stroke-width="2.5">2</text>
+<text x="120" y="172" text-anchor="start" dx="2" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#t2-sisik)" stroke="#1D2B36" stroke-width="2.5">7</text>
 </svg></span></span></div>
   </div>
 </article>
 <article class="logo-card" id="ceplok">
-  <div class="logo-art"><img src="assets/logos/ceplok.svg" alt="Ceplok snakes logo option" loading="lazy"></div>
+  <div class="logo-art"><img src="assets/logos/ceplok.svg" alt="Ceplok footsteps logo option" loading="lazy"></div>
   <div class="logo-body">
     <p class="logo-num">Option 09 · Hand-coded SVG (no Canva)</p>
-    <h2>Ceplok snakes</h2>
-    <p><strong>The idea.</strong> A ceplok grid (a repeating geometric batik layout) built from S-shaped snakes that alternate direction and colour, like a woven mat.</p>
-    <p><strong>Why it works.</strong> Playful and very 'Python': a grid of S's for every snake in the community. Works as a repeating pattern for backdrops, lanyards and slides.</p>
-    <p><strong>Watch out.</strong> The S shapes can read as the letter S or as squiggles, so it is less distinctive alone than as a pattern.</p>
+    <h2>Ceplok footsteps</h2>
+    <p><strong>The idea.</strong> A ceplok grid, the repeating geometric batik layout, built from pairs of bare footprints walking side by side in Python blue and saffron.</p>
+    <div class="asia asia--medium">
+      <p class="asia-head"><span class="asia-label">Asia &amp; the Pacific</span><span class="asia-level">Signal: Medium</span></p>
+      <p>Ceplok is the batik of order and community: identical units that only make sense together. Here each pair of feet is a delegation walking in from somewhere in the region, side by side; the repeat can tile endlessly across lanyards, stage backdrops and slides.</p>
+      <p class="asia-grow"><strong>To strengthen it:</strong> Tint each column with a different host community&#x27;s colours, or let the footprints converge on a centre point on larger formats.</p>
+    </div>
+    <p><strong>Why it works.</strong> Playful, with a clear Monty Python foot link, and it works best as a repeating pattern.</p>
+    <p><strong>Watch out.</strong> As a single icon it is less distinctive than as a pattern.</p>
     <div class="sizes" aria-label="Small-size preview"><span>At small sizes</span><span class="s32"><img src="assets/logos/ceplok.svg" alt="" class="tiny"></span><span class="s20"><img src="assets/logos/ceplok.svg" alt="" class="tiny"></span></div>
   </div>
 </article>

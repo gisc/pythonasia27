@@ -15,7 +15,8 @@ History (from the [Python wiki](https://wiki.python.org/python/conferences/pycon
 ## Design decisions
 
 - **Not the skyline.** The hero is a hawker-centre table where people from across the region share food and code. Marina Bay appears only as a faint background detail. The Singapore section shows shophouses, places of worship of several faiths, void decks and the MRT.
-- **Signature tile.** A Peranakan-style tile with batik/songket borders and Python's two snakes at its centre; reused as divider, accent and CTA texture.
+- **Signature tile.** A Peranakan-style tile with batik/songket borders, circuit lines and a blue-and-yellow bloom at its centre; reused as divider, accent and CTA texture.
+- **No snakes.** Python is named after *Monty Python's Flying Circus*, not the reptile ([Python FAQ](https://docs.python.org/3/faq/general.html#why-is-it-called-python)). Apart from the official PSF logo, our artwork uses the Monty Python foot or boot (the foot comes from Bronzino's *An Allegory with Venus and Cupid*, c. 1545, via Terry Gilliam's animation) as original, stylised drawings, never copies of the Monty Python artwork.
 - **Palette.** Cream paper, deep ink, Python blue and saffron, teal and terracotta from Peranakan tiles. SG red is reserved for SG62.
 - **Type.** Fraunces (warm display serif) with Plus Jakarta Sans, a typeface designed for Jakarta's city identity: a quiet regional nod.
 - **Welcome ribbon** in 20 languages of the region, each with a `lang` attribute for correct screen-reader pronunciation and font fallback.
@@ -24,4 +25,6 @@ History (from the [Python wiki](https://wiki.python.org/python/conferences/pycon
 
 ## Canva assets
 
-All illustrations were generated with Canva and upscaled there (media ids): hero `MAHeLqXTIBQ`, tile `MAHeLlB-D7c`, region map `MAHeLq-zWtY`, Singapore neighbourhoods `MAHeLsU8F7Y`, inclusion `MAHeLp1uZD4`.
+All illustrations were generated with Canva and upscaled there (media ids): hero `MAHeLqXTIBQ`, tile (snake-free) `MAHeLw6PIPA`, region map `MAHeLq-zWtY`, Singapore neighbourhoods `MAHeLsU8F7Y`, inclusion `MAHeLp1uZD4`.
+
+Logo options (logos.html): canting foot `MAHeL4Ag_34`, parang footsteps `MAHeLylkXMc`, orchid boot `MAHeL8NUJ_E`, mega mendung `MAHeLmFQfWc`, patchwork foot `MAHeL1AOZaM`.
