@@ -11,9 +11,12 @@ Live on GitHub Pages: https://gisc.github.io/pythonasia27/
 | `index.html` | Single-page home: hero, homecoming story and timeline, theme, region, programme, inclusion, Singapore + SG62, get involved, organisers, FAQ |
 | `code-of-conduct.html` | Code of Conduct and accessibility commitments |
 | `404.html` | Friendly not-found page |
+| `logos.html` | Internal page of batik logo options with justifications (not linked, `noindex`) |
 | `assets/css/site.css` | All styles and design tokens |
 | `assets/js/site.js` | Mobile nav, reading preferences (larger text, reduce motion), scroll reveal |
 | `assets/brand/` | `mark.svg` (tile-rosette logomark), `sg62.svg` (SG62 community badge) |
+| `assets/logos/` | Logo option artwork (Canva WebP + hand-coded SVG) |
+| `assets/flags/` | Country flags for the timeline, from [flag-icons](https://github.com/lipis/flag-icons) (MIT) |
 | `assets/img/` | Illustrations generated with Canva, exported as WebP |
 | `docs/DESIGN.md` | Research notes and design decisions |
 | `experiments/` | Earlier explorations, not used by the site |

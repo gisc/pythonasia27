@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" role="img"><title>pa27 batik monogram</title>
+<defs>
+<pattern id="cecek" width="10" height="10" patternUnits="userSpaceOnUse"><rect width="10" height="10" fill="#C24A35"/><circle cx="5" cy="5" r="1.6" fill="#FCE7B2"/></pattern>
+<pattern id="sisik" width="16" height="10" patternUnits="userSpaceOnUse"><rect width="16" height="10" fill="#0F6E6E"/><path d="M0 10 A8 8 0 0 1 16 10" fill="none" stroke="#D5ECE8" stroke-width="1.6"/></pattern>
+<pattern id="garis" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="8" height="8" fill="#3670A0"/><rect width="3" height="8" fill="#F2B632"/></pattern>
+</defs>
+<rect x="6" y="6" width="228" height="188" rx="34" fill="#FBF6EC" stroke="#1D2B36" stroke-width="4"/>
+<text x="120" y="108" text-anchor="middle" font-family="'Plus Jakarta Sans','Arial Black','Helvetica Neue',Arial,sans-serif" font-weight="800" font-size="92" letter-spacing="-4" fill="url(#garis)" stroke="#1D2B36" stroke-width="3">pa</text>
+<text x="122" y="172" text-anchor="end" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#cecek)" stroke="#1D2B36" stroke-width="2.5">2</text>
+<text x="120" y="172" text-anchor="start" dx="2" font-family="'Fraunces',Georgia,serif" font-weight="700" font-size="62" fill="url(#sisik)" stroke="#1D2B36" stroke-width="2.5">7</text>
+</svg>
