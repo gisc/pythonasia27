@@ -15,13 +15,22 @@ History (from the [Python wiki](https://wiki.python.org/python/conferences/pycon
 ## Design decisions
 
 - **Not the skyline.** The hero is a hawker-centre table where people from across the region share food and code. Marina Bay appears only as a faint background detail. The Singapore section shows shophouses, places of worship of several faiths, void decks and the MRT.
-- **Signature tile.** A Peranakan-style tile with batik/songket borders, circuit lines and a blue-and-yellow bloom at its centre; reused as divider, accent and CTA texture.
+- **Signature tile.** A Peranakan-style tile with batik/songket borders, circuit lines and a blue-and-yellow bloom at its centre; shown large in the theme section and beside the mailing-list sign-up.
 - **No snakes.** Python is named after *Monty Python's Flying Circus*, not the reptile ([Python FAQ](https://docs.python.org/3/faq/general.html#why-is-it-called-python)). Apart from the official PSF logo, our artwork uses the Monty Python foot or boot (the foot comes from Bronzino's *An Allegory with Venus and Cupid*, c. 1545, via Terry Gilliam's animation) as original, stylised drawings, never copies of the Monty Python artwork.
-- **Palette.** Cream paper, deep ink, Python blue and saffron, teal and terracotta from Peranakan tiles. SG red is reserved for SG62.
-- **Type.** Fraunces (warm display serif) with Plus Jakarta Sans, a typeface designed for Jakarta's city identity: a quiet regional nod.
+- **Palette.** White ground, deep ink, Python blue and saffron, teal and terracotta from Peranakan tiles. SG red is reserved for Singapore in the timeline and SG62.
+- **Type.** Plus Jakarta Sans throughout, a typeface designed for Jakarta's city identity.
 - **Welcome ribbon** in 20 languages of the region, each with a `lang` attribute for correct screen-reader pronunciation and font fallback.
-- **Accessibility.** Skip link, landmarks, descriptive alt text on every illustration, visible focus, `prefers-reduced-motion` plus on-page "Larger text" and "Reduce motion" toggles, colour contrast checked against cream.
+- **Accessibility.** Skip link, landmarks, descriptive alt text on every illustration, visible focus, `prefers-reduced-motion` plus on-page "Larger text" and "Reduce motion" toggles, colour contrast checked against white.
 - **Honesty.** Dates, venue, CfP and ticketing are marked as coming; inclusion items are framed as plans with details to follow. Childcare, captions and travel grants are left out until confirmed.
+
+## Plain style (22 December 2026)
+
+Gi asked for the text and style to be vetted for AI slop. Keep these out when editing:
+
+- **Copy:** slogans in place of headings, "not X but Y", groups of three abstract nouns, metaphors (tables, threads, families, journeys), and the same welcome repeated in every section. Say each thing once, and give a fact, a place or an action.
+- **Style:** small caps labels above headings, emoji icons, numbered cards, pills, gradients, tilted or floating pictures, fade-in on scroll, and boxes around everything. Use headings, thin rules and columns.
+- **Ticks** imply something is confirmed. Plans are listed without them.
+- **The red "s"** in the hero marks the theme: PyCon SG's "culture" made plural.
 
 ## Canva assets
 
