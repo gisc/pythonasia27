@@ -21,7 +21,7 @@ History (from the [Python wiki](https://wiki.python.org/python/conferences/pycon
 - **Type.** Fraunces (warm display serif) with Plus Jakarta Sans, a typeface designed for Jakarta's city identity: a quiet regional nod.
 - **Welcome ribbon** in 20 languages of the region, each with a `lang` attribute for correct screen-reader pronunciation and font fallback.
 - **Accessibility.** Skip link, landmarks, descriptive alt text on every illustration, visible focus, `prefers-reduced-motion` plus on-page "Larger text" and "Reduce motion" toggles, colour contrast checked against cream.
-- **Honesty.** Dates, venue, CfP and ticketing are marked as coming; inclusion items are framed as commitments with details to follow.
+- **Honesty.** Dates, venue, CfP and ticketing are marked as coming; inclusion items are framed as plans with details to follow. Childcare, captions and travel grants are left out until confirmed.
 
 ## Canva assets
 

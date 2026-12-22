@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en-SG" class="no-js">
+<html lang="en-SG">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,20 +16,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,0..100,0..1;1,9..144,400..700,0..100,0..1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/site.css">
-  <script>document.documentElement.classList.remove('no-js');</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 
-  <div class="topbar">
+  <aside class="topbar" aria-label="Organisers and reading preferences">
     <div class="wrap">
-      <p style="margin:0">Co-organised by the <a href="https://pythonasia.org">Python Asia Organization</a> and <a href="https://pycon.sg">Python User Group Singapore</a></p>
+      <p style="margin:0">Co-organised by the <a href="https://pythonasia.org">Python Asia Organization</a> and <a href="https://pugs.org.sg/">Python User Group Singapore</a></p>
       <div class="a11y-tools" role="group" aria-label="Reading preferences">
         <button type="button" data-toggle="large-text" aria-pressed="false">Larger text</button>
         <button type="button" data-toggle="reduce-motion" aria-pressed="false">Reduce motion</button>
       </div>
     </div>
-  </div>
+  </aside>
 
   <header class="site-header">
     <div class="wrap">
@@ -70,10 +69,11 @@
             <a class="btn" href="#get-involved">Get involved</a>
             <a class="btn btn--ghost" href="#story">Our story</a>
           </div>
+          <p class="hero-orgs">Co-organised by <a href="https://pythonasia.org">Python Asia Organization</a> and <a href="https://pugs.org.sg/">Python User Group Singapore</a></p>
         </div>
         <div class="hero-art">
           <figure>
-            <img src="assets/img/hero-community.webp" width="1800" height="1016"
+            <img src="assets/img/hero-community.webp" srcset="assets/img/hero-community-900.webp 900w, assets/img/hero-community.webp 1800w" sizes="(max-width: 900px) 92vw, 540px" width="1800" height="1016"
                  alt="Illustration of a long hawker-centre table under paper lanterns, where people from across Asia and the Pacific of many ages, faiths and abilities share food and code together on laptops.">
           </figure>
           <div class="hero-tile" aria-hidden="true"><img src="assets/img/tile-pattern.webp" alt="" width="96" height="96"></div>
@@ -138,7 +138,7 @@
           <p class="eyebrow">A homecoming</p>
           <h2 id="story-title">It started here. Now it comes home, bigger.</h2>
           <p class="story-quote">In 2010, a small group of Pythonistas in Singapore started a regional conference. Seventeen years later, it has travelled across Asia and grown into a family.</p>
-          <p>PyCon APAC was inaugurated in Singapore in 2010, then journeyed to Japan, Taiwan, Korea, Malaysia, the Philippines and Indonesia, carried each year by a different local community. In 2025 it took its final bow as PyCon APAC in Manila, and the community voted to continue as <strong>PythonAsia</strong>, now stewarded by the <a href="https://pythonasia.org">Python Asia Organization</a>.</p>
+          <p>PyCon APAC was inaugurated in Singapore in 2010, then journeyed to Japan, Taiwan, Korea, Malaysia, the Philippines, Thailand and Indonesia, carried each year by a different local community. In 2025 it took its final bow as PyCon APAC in Manila, and the community voted to continue as <strong>PythonAsia</strong>, now stewarded by the <a href="https://pythonasia.org">Python Asia Organization</a>.</p>
           <p>Singapore's own story had a pause. PyCon SG went quiet from 2020 to 2024, until Python User Group Singapore brought it back in 2025. In 2026, PyCon SG asked what happens <em>where innovation meets culture</em>. In 2027 we ask it again, this time with all of Asia at the table.</p>
           <p><strong>PythonAsia 2027 is that homecoming</strong>, and every community that carried the torch is invited.</p>
         </div>
@@ -155,7 +155,8 @@
             <li><span class="yr">2017</span><img class="flag" src="assets/flags/my.svg" alt="" width="32" height="24"><span class="host">Malaysia</span></li>
             <li class="sg"><span class="yr">2018</span><img class="flag" src="assets/flags/sg.svg" alt="" width="32" height="24"><span class="host">Singapore</span></li>
             <li><span class="yr">2019</span><img class="flag" src="assets/flags/ph.svg" alt="" width="32" height="24"><span class="host">Philippines</span></li>
-            <li class="muted"><span class="yr">2020–21</span><img class="flag" src="assets/flags/online.svg" alt="" width="32" height="24"><span class="host">The pandemic years: the community carried on online</span></li>
+            <li><span class="yr">2020</span><img class="flag" src="assets/flags/my.svg" alt="" width="32" height="24"><span class="host">Malaysia <span class="tag">Online</span></span></li>
+            <li><span class="yr">2021</span><img class="flag" src="assets/flags/th.svg" alt="" width="32" height="24"><span class="host">Thailand <span class="tag">Online</span></span></li>
             <li><span class="yr">2022</span><img class="flag" src="assets/flags/tw.svg" alt="" width="32" height="24"><span class="host">Taiwan</span></li>
             <li><span class="yr">2023</span><img class="flag" src="assets/flags/jp.svg" alt="" width="32" height="24"><span class="host">Japan</span></li>
             <li><span class="yr">2024</span><img class="flag" src="assets/flags/id.svg" alt="" width="32" height="24"><span class="host">Indonesia</span></li>
@@ -231,8 +232,8 @@
           <li><span class="greet">China &amp; Mongolia</span><span class="place">East Asian communities</span></li>
           <li><span class="greet">Australia &amp; New Zealand</span><span class="place">PyCon AU · Kiwi PyCon</span></li>
           <li><span class="greet">Pacific Islands</span><span class="place">Pythonistas of Oceania</span></li>
-          <li><span class="greet">Cambodia, Laos, Myanmar, Brunei, Timor-Leste</span><span class="place">Growing communities</span></li>
-          <li class="you"><span class="greet">Your community?</span><span class="place">Not listed yet? <a href="#get-involved">Tell us</a></span></li>
+          <li class="wide"><span class="greet">Cambodia, Laos, Myanmar, Brunei, Timor-Leste</span><span class="place">Growing communities</span></li>
+          <li class="you"><span class="greet">Your community?</span><span class="place">Not listed yet? <a href="https://pythonasia.org/contact/">Tell us</a></span></li>
         </ul>
       </div>
     </section>
@@ -262,25 +263,22 @@
     <section class="section section--paper" id="inclusion" aria-labelledby="inclusion-title">
       <div class="wrap inclusion-grid">
         <figure class="reveal">
-          <img src="assets/img/inclusion.webp" width="1400" height="1055" loading="lazy"
-               alt="Illustration of a welcoming conference hall: a speaker with a sign-language interpreter, a quiet room with soft lighting, a kids' corner, a blind attendee walking with a volunteer, and a help desk greeting newcomers.">
+          <img src="assets/img/inclusion.webp" width="906" height="1055" loading="lazy"
+               alt="Illustration of a welcoming conference hall: a speaker on stage, groups of attendees chatting, a blind attendee walking with a volunteer, and a help desk greeting newcomers.">
         </figure>
         <div class="reveal">
           <p class="eyebrow">For everyone</p>
           <h2 id="inclusion-title">Built for every kind of Pythonista.</h2>
-          <p class="lede">Inclusion is not a page we add at the end. It shapes how we plan the venue, the programme, the food and the price. These are our commitments; details will follow as we confirm them.</p>
+          <p class="lede">Inclusion is not a page we add at the end. It shapes how we plan the venue, the programme, the food and the price. This is what we are planning; details will follow as we confirm them.</p>
           <ul class="commitments">
-            <li><div><strong>Financial aid</strong><span>Grants for tickets, travel and stay, with priority for first-timers from across the region.</span></div></li>
             <li><div><strong>Accessible venue</strong><span>Step-free access, accessible toilets and reserved seating.</span></div></li>
-            <li><div><strong>Live captions</strong><span>Captioning for talks, and recordings published afterwards.</span></div></li>
             <li><div><strong>Quiet &amp; prayer rooms</strong><span>Calm spaces to rest, recharge or pray throughout the day.</span></div></li>
-            <li><div><strong>Families welcome</strong><span>Childcare support and a nursing room, so parents can attend.</span></div></li>
             <li><div><strong>Food for all</strong><span>Halal, vegetarian and vegan options, with clear allergen labels.</span></div></li>
             <li><div><strong>Pronoun stickers &amp; lanyards</strong><span>Including a lanyard colour for "please don't photograph me".</span></div></li>
             <li><div><strong>A Code of Conduct that works</strong><span>A trained response team, reachable in person and online. <a href="code-of-conduct.html">Read it</a>.</span></div></li>
           </ul>
           <div class="ewcp">
-            <p><strong>Everyone who can, pays.</strong> We carry forward this PythonAsia principle, so that people who cannot pay can still come. Corporate, individual and student tickets will be priced to keep the door open.</p>
+            <p><strong>Everyone who can, pays.</strong> We carry forward this PythonAsia principle, so that those who can pay help keep the conference open to more people.</p>
           </div>
         </div>
       </div>
@@ -328,25 +326,25 @@
             <span class="status">Opening soon</span>
             <h3>Speak</h3>
             <p>Share your work, your story or your community. First-time speakers get mentoring from proposal to stage.</p>
-            <a class="more" href="https://pythonasia.org">Follow PythonAsia for the CfP</a>
+            <a class="more" href="https://groups.google.com/a/pythonasia.org/g/community">Join the mailing list for the CfP</a>
           </article>
           <article class="involve-card reveal">
             <span class="status">Opening soon</span>
             <h3>Volunteer</h3>
-            <p>From registration desks to the captioning team. Volunteering is the best way to make friends at a PyCon.</p>
-            <a class="more" href="https://pycon.sg">Join via PyCon SG</a>
+            <p>From the registration desk to the session rooms. Volunteering is the best way to make friends at a PyCon.</p>
+            <a class="more" href="https://pythonasia.org/contact/">Offer to help</a>
           </article>
           <article class="involve-card reveal">
             <span class="status">Prospectus in preparation</span>
             <h3>Sponsor</h3>
-            <p>Reach developers from more than a dozen countries and help fund financial aid for the region.</p>
-            <a class="more" href="https://pythonasia.org">Partner with PythonAsia</a>
+            <p>Reach developers from more than a dozen countries and help bring the region's communities together.</p>
+            <a class="more" href="https://pythonasia.org/contact/">Ask about sponsoring</a>
           </article>
           <article class="involve-card reveal">
             <span class="status">Always open</span>
             <h3>Bring your community</h3>
             <p>Run a booth, host a sprint, co-organise a session or send a delegation. Every user group is welcome.</p>
-            <a class="more" href="https://pythonasia.org">Connect with PAO</a>
+            <a class="more" href="https://pythonasia.org/contact/">Connect with PAO</a>
           </article>
         </div>
       </div>
@@ -371,7 +369,7 @@
             <span class="role">Host community</span>
             <h3>Python User Group Singapore</h3>
             <p>The community behind PyCon SG, revived in 2025 and organised alongside PyLadies Singapore. We bring the venue, the volunteers, the local flavour and the welcome.</p>
-            <a href="https://pycon.sg">pycon.sg</a>
+            <a href="https://pugs.org.sg/">pugs.org.sg</a>
           </article>
         </div>
         <p class="handshake reveal">From Manila in 2026 to Singapore in 2027, and onward to wherever the region takes us next.</p>
@@ -408,11 +406,7 @@
           </details>
           <details>
             <summary>What language will talks be in?</summary>
-            <p>The main programme will be in English. We are exploring sessions and open spaces in other languages of the region, and live captions to help everyone follow along.</p>
-          </details>
-          <details>
-            <summary>Can I get help to attend?</summary>
-            <p>Yes. We plan to offer financial aid for tickets, travel and accommodation. Details will be published here when applications open.</p>
+            <p>The main programme will be in English. We are exploring sessions and open spaces in other languages of the region.</p>
           </details>
           <details>
             <summary>Do I need a visa for Singapore?</summary>
@@ -428,10 +422,11 @@
         <div class="notify reveal">
           <div>
             <h2 id="notify-title">Save the month. June 2027.</h2>
-            <p>Tickets, the Call for Proposals and financial aid will all be announced through PythonAsia and PyCon SG. Follow along so you don't miss them.</p>
+            <p>Tickets and the Call for Proposals will be announced through PythonAsia and PyCon SG. Join the mailing list so you don't miss them.</p>
           </div>
-          <div style="display:flex;flex-wrap:wrap;gap:.8rem">
-            <a class="btn" href="https://pythonasia.org">pythonasia.org</a>
+          <div class="notify-links">
+            <a class="btn" href="https://groups.google.com/a/pythonasia.org/g/community">Join the mailing list</a>
+            <a class="btn btn--light" href="https://pythonasia.org">pythonasia.org</a>
             <a class="btn btn--light" href="https://pycon.sg">pycon.sg</a>
           </div>
         </div>
@@ -466,6 +461,8 @@
           <h2>Community</h2>
           <ul>
             <li><a href="https://pythonasia.org">Python Asia Organization</a></li>
+            <li><a href="https://pythonasia.org/contact/">Contact us through PAO</a></li>
+            <li><a href="https://pugs.org.sg/">Python User Group Singapore</a></li>
             <li><a href="https://pycon.sg">PyCon SG</a></li>
             <li><a href="https://2026.pythonasia.org">PythonAsia 2026, Manila</a></li>
             <li><a href="https://www.python.org/psf/">Python Software Foundation</a></li>
