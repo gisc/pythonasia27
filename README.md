@@ -26,6 +26,6 @@ Plain HTML, CSS and JS: no build step. Open `index.html` locally or run `python3
 ## Updating
 
 - **Dates and venue:** search `index.html` for "dates to be announced" and "To be announced".
-- **CfP and ticket links:** the "Get involved" cards currently point to the PAO mailing list and contact page.
+- **CfP and ticket links:** the "Get involved" cards currently point to the PAO mailing list and `pyconsg@computing.sg`, the contact address for the site.
 - **Not confirmed:** childcare, live captions and travel grants. Do not mention them until the organisers confirm.
 - **SG62:** `assets/brand/sg62.svg` is a community celebration badge. If an official SG62 logo is released, check its usage guidelines before swapping it in.
