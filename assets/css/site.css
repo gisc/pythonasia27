@@ -281,7 +281,7 @@ html.reduce-motion .marquee ul { flex-wrap: wrap; justify-content: center; }
 
 /* ---------- Region ---------- */
 .map-figure { margin: 0 0 2.5rem; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); }
-.map-figure img { width: 100%; aspect-ratio: 16/8; object-fit: cover; }
+.map-figure img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
 .map-figure figcaption { background: var(--paper); padding: .8rem 1.2rem; font-size: .9rem; color: var(--ink-soft); }
 .communities { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: .8rem; list-style: none; padding: 0; margin: 0; }
 .communities li {

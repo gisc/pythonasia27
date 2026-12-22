@@ -25,6 +25,8 @@ History (from the [Python wiki](https://wiki.python.org/python/conferences/pycon
 
 ## Canva assets
 
-All illustrations were generated with Canva and upscaled there (media ids): hero `MAHeLqXTIBQ`, tile (snake-free) `MAHeLw6PIPA`, region map `MAHeLq-zWtY`, Singapore neighbourhoods `MAHeLsU8F7Y`, inclusion `MAHeLp1uZD4`.
+All illustrations were generated with Canva and upscaled there (media ids): hero `MAHeLqXTIBQ`, tile (snake-free) `MAHeLw6PIPA`, Singapore neighbourhoods `MAHeLsU8F7Y`, inclusion `MAHeLp1uZD4`.
+
+Region map: the coastline is real geography ([Natural Earth](https://www.naturalearthdata.com/), public domain), Pacific-centred and drawn without national borders. The travellers are Canva figures (sheets `MAHecuG1hGE`, `MAHecqH87yA`, `MAHecrrIO0M`, `MAHecqewdx8`), each placed near the community it represents. Dots without a figure mark more communities.
 
 Logo options (logos.html): canting foot `MAHeL4Ag_34`, parang footsteps `MAHeLylkXMc`, orchid boot `MAHeL8NUJ_E`, mega mendung `MAHeLmFQfWc`, patchwork foot `MAHeL1AOZaM`.
