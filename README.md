@@ -9,6 +9,7 @@ Live on GitHub Pages: https://gisc.github.io/pythonasia27/
 | Path | What it is |
 | --- | --- |
 | `index.html` | Single-page home: hero, homecoming story and timeline, theme, region, programme, inclusion, Singapore + SG62, get involved, organisers, FAQ |
+| `visit.html` | Practical Singapore guide for overseas participants |
 | `code-of-conduct.html` | Code of Conduct and accessibility commitments |
 | `404.html` | Friendly not-found page |
 | `logos.html` | Internal page of batik logo options with justifications (not linked, `noindex`) |
@@ -26,6 +27,7 @@ Plain HTML, CSS and JS: no build step. Open `index.html` locally or run `python3
 ## Updating
 
 - **Dates and venue:** search `index.html` for "dates to be announced" and "To be announced".
+- **Visitor guide:** entry rules, fares and health rules in `visit.html` were checked on 22 December 2026. Recheck the linked official pages before registration opens and again before the conference, then update the "Checked" line. Once the venue is known, add it with places to stay.
 - **CfP and ticket links:** the "Get involved" cards currently point to the PAO mailing list and `pyconsg@computing.sg`, the contact address for the site.
 - **Not confirmed:** childcare, live captions and travel grants. Do not mention them until the organisers confirm.
 - **SG62:** `assets/brand/sg62.svg` is a community celebration badge. If an official SG62 logo is released, check its usage guidelines before swapping it in.

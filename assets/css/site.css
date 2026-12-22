@@ -421,6 +421,53 @@ html.js-reveal.reduce-motion .reveal { opacity: 1; transform: none; transition: 
 .page .prose h2 { font-size: 1.8rem; margin-top: 2.2rem; }
 .page .prose li { margin-bottom: .4rem; }
 
+/* ---------- Visiting Singapore guide ---------- */
+.sg-visit {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem 2rem; margin-top: 2rem;
+  padding: 1.3rem 1.6rem; border-radius: var(--radius); background: var(--teal-soft);
+}
+.sg-visit p { margin: 0; }
+.sg-visit .btn { flex: none; }
+@media (max-width: 640px) { .sg-visit { flex-direction: column; align-items: stretch; } .sg-visit .btn { justify-content: center; } }
+
+.guide .section-head { margin-bottom: 1.5rem; }
+.guide section { margin-top: clamp(2.5rem, 6vw, 4rem); scroll-margin-top: 90px; }
+.guide section > p { max-width: 68ch; }
+.guide-nav { display: flex; flex-wrap: wrap; gap: .5rem; }
+.guide-nav a {
+  padding: .55rem 1rem; border-radius: 999px; background: var(--paper); border: 1px solid var(--line);
+  color: var(--ink); font-weight: 700; font-size: .95rem; text-decoration: none;
+}
+.guide-nav a:hover { background: var(--sand); }
+.guide-note { margin: 1.5rem 0 0; padding: 1.1rem 1.4rem; border-radius: var(--radius-sm); background: var(--saffron-soft); }
+.guide-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; }
+.guide-card {
+  display: flex; flex-direction: column; gap: .5rem; padding: 1.5rem;
+  background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius);
+}
+.guide-card h3 { margin: 0; font-size: 1.2rem; }
+.guide-card p { margin: 0; flex: 1; color: var(--ink-soft); font-size: .97rem; }
+.guide-card .more { font-weight: 750; padding-block: .3rem; }
+.guide-facts { margin: 0; border-top: 1px solid var(--line); }
+.guide-facts div { display: grid; grid-template-columns: 12rem 1fr; gap: .2rem 1.5rem; padding: 1rem 0; border-bottom: 1px solid var(--line); }
+.guide-facts dt { font-weight: 750; }
+.guide-facts dd { margin: 0; color: var(--ink-soft); max-width: 68ch; }
+.guide .sg-figure { margin-bottom: 1.5rem; }
+.guide-phones { list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; margin: 0 0 1.2rem; padding: 0; }
+.guide-phones a {
+  display: flex; align-items: center; gap: .8rem; padding: .9rem 1.4rem; border-radius: var(--radius-sm);
+  background: var(--ink); color: #fff; font-weight: 700; text-decoration: none;
+}
+.guide-phones strong { font-family: var(--font-display); font-size: 1.8rem; line-height: 1; color: var(--saffron); }
+.guide-checked { margin: 3rem 0 0; font-size: .9rem; color: var(--ink-soft); }
+@media (max-width: 960px) { .guide-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) {
+  .guide-grid { grid-template-columns: 1fr; gap: .7rem; }
+  .guide-card { padding: 1.2rem; }
+  .guide-facts div { grid-template-columns: 1fr; }
+  .guide-phones li { flex: 1 1 100%; }
+}
+
 /* ---------- Responsive refinements: small phones, landscape phones, tablets ---------- */
 .brand strong, .brand small { white-space: nowrap; }
 
