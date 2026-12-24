@@ -1,12 +1,12 @@
 /* PythonAsia 2027 · Singapore
-   White ground, deep ink, and colours taken from the tile: Python blue, saffron,
+   Warm cream ground, deep ink, and colours taken from the tile: Python blue, saffron,
    teal and terracotta. SG red is reserved for Singapore in the timeline and SG62.
-   One typeface throughout. Rules and columns, not cards. */
+   Fraunces for headings, Plus Jakarta Sans for everything else. Rules and columns, not cards. */
 
 :root {
-  --cream: #FFFFFF;
-  --paper: #FFFFFF;
-  --sand: #F6EFE1;
+  --cream: #FBF6EC;
+  --paper: #FFFDF8;
+  --sand: #F3E9D6;
   --ink: #1D2B36;
   --ink-soft: #46535E;
   --blue: #3670A0;
@@ -20,11 +20,11 @@
   --sg-red: #D62823;
   --line: rgba(29, 43, 54, 0.14);
 
-  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-display: "Fraunces", "Iowan Old Style", Georgia, serif;
   --font-body: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 
-  --radius: 8px;
-  --radius-sm: 6px;
+  --radius: 14px;
+  --radius-sm: 10px;
   --shadow: 0 1px 2px rgba(29,43,54,.12);
   --max: 1180px;
   --gutter: clamp(1.1rem, 4vw, 2.5rem);
@@ -73,9 +73,9 @@ a:hover { color: var(--terracotta); }
 
 .wrap { width: min(100% - 2 * var(--gutter), var(--max)); margin-inline: auto; }
 
-h1, h2, h3 { font-family: var(--font-display); font-weight: 800; line-height: 1.12; letter-spacing: -0.025em; text-wrap: balance; margin: 0 0 .5em; }
-h1 { font-size: clamp(2.4rem, 5.4vw, 4.4rem); }
-h2 { font-size: clamp(1.8rem, 3.6vw, 2.75rem); }
+h1, h2, h3 { font-family: var(--font-display); font-weight: 600; line-height: 1.1; letter-spacing: -0.015em; text-wrap: balance; margin: 0 0 .5em; }
+h1 { font-size: clamp(2.6rem, 5.8vw, 4.8rem); }
+h2 { font-size: clamp(2rem, 4vw, 3.1rem); }
 h3 { font-size: 1.35rem; font-family: var(--font-body); font-weight: 750; letter-spacing: -0.01em; }
 p { margin: 0 0 1em; }
 
@@ -167,6 +167,8 @@ p { margin: 0 0 1em; }
 .welcome {
   margin-top: clamp(3rem, 6vw, 5rem);
   background: var(--teal); color: #fff; overflow: hidden; position: relative;
+  border-block: 6px solid transparent;
+  border-image: repeating-linear-gradient(90deg, var(--saffron) 0 18px, var(--terracotta) 18px 36px, var(--blue) 36px 54px, var(--cream) 54px 72px) 6;
 }
 .marquee { display: flex; width: max-content; animation: marquee 60s linear infinite; }
 .marquee:hover { animation-play-state: paused; }
@@ -189,8 +191,12 @@ html.reduce-motion .marquee ul { flex-wrap: wrap; justify-content: center; }
 .section--ink a { color: var(--saffron); }
 .section-head { max-width: 760px; margin-bottom: clamp(1.5rem, 3vw, 2.25rem); }
 
+/* Band of tiles between the story and the theme */
+.tile-divider { height: 28px; background: url("../img/tile-pattern.webp") 0 0 / 28px 28px repeat-x; }
+
 /* ---------- Homecoming / story ---------- */
 .story-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 6vw, 5rem); align-items: start; }
+.story-quote { font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(1.4rem, 2.3vw, 1.85rem); line-height: 1.32; }
 @media (max-width: 860px) { .story-grid { grid-template-columns: 1fr; } }
 
 .timeline { list-style: none; margin: 0; padding: 0; position: relative; }
@@ -233,12 +239,24 @@ html.reduce-motion .marquee ul { flex-wrap: wrap; justify-content: center; }
 @media (max-width: 760px) { .columns--2, .columns--3 { grid-template-columns: 1fr; gap: 1.5rem; } }
 @media (max-width: 560px) { .columns--4 { grid-template-columns: 1fr; gap: 1.5rem; } }
 
+.involve-head { display: grid; grid-template-columns: 1.7fr 1fr; gap: 1.5rem clamp(2rem, 6vw, 5rem); align-items: center; margin-bottom: 2.5rem; }
+.involve-head p { margin: 0; }
+.involve-head img { width: 100%; max-width: 360px; justify-self: end; }
+@media (max-width: 640px) { .involve-head { grid-template-columns: 1fr; } .involve-head img { max-width: 230px; justify-self: center; } }
+
+.handshake { margin: 2.5rem 0 0; font-family: var(--font-display); font-style: italic; font-weight: 500; font-size: clamp(1.25rem, 2vw, 1.5rem); color: var(--ink-soft); }
+
 /* ---------- Region ---------- */
 .map-figure { margin: 0 0 2.5rem; border-radius: var(--radius); overflow: hidden; }
 .map-figure img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
-.communities { columns: 4 150px; column-gap: 2rem; list-style: none; padding: 0; margin: 0; }
-.communities li { break-inside: avoid; padding: .3rem 0; }
-.communities span { color: var(--ink-soft); }
+.communities { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem 1.25rem; list-style: none; padding: 0; margin: 0; }
+.communities li { display: flex; align-items: center; gap: .9rem; line-height: 1.35; }
+.communities img { flex: none; width: 92px; height: 92px; object-fit: contain; }
+.communities strong { display: block; font-size: 1.1rem; }
+.communities span { font-size: .92rem; color: var(--ink-soft); }
+@media (max-width: 1040px) { .communities { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 800px) { .communities { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .communities li { flex-direction: column; gap: .4rem; text-align: center; } }
 .communities-more { margin: 1.5rem 0 0; max-width: 68ch; }
 
 /* ---------- Programme ---------- */
@@ -379,10 +397,13 @@ html.reduce-motion .marquee ul { flex-wrap: wrap; justify-content: center; }
 .guide-split--flip figure { order: 1; }
 .guide #about h3 { margin-top: 1.8rem; }
 
-.hellos { list-style: none; margin: 0 0 1.8rem; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.2rem; }
-.hellos li { display: flex; flex-direction: column; justify-content: space-between; }
-.hellos b { font-size: 1.6rem; line-height: 1.35; }
-.hellos span { font-size: .9rem; color: var(--ink-soft); }
+.hellos { list-style: none; margin: 0 0 1.8rem; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: .8rem; }
+.hellos li { padding: 1.2rem 1.1rem; border-radius: var(--radius); color: #fff; background: var(--teal); display: flex; flex-direction: column; justify-content: space-between; gap: .5rem; }
+.hellos b { font-size: 1.45rem; line-height: 1.3; }
+.hellos span { font-size: .9rem; }
+.hellos li:nth-child(2) { background: #A33A28; }
+.hellos li:nth-child(3) { background: var(--blue-deep); }
+.hellos li:nth-child(4) { background: var(--saffron); color: var(--ink); }
 
 @media (max-width: 960px) { .glance { grid-template-columns: repeat(3, 1fr); } .hellos { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 760px) {

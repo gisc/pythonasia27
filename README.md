@@ -19,6 +19,7 @@ Live on GitHub Pages: https://gisc.github.io/pythonasia27/
 | `assets/logos/` | Logo option artwork (Canva WebP + hand-coded SVG) |
 | `assets/flags/` | Country flags for the timeline, from [flag-icons](https://github.com/lipis/flag-icons) (MIT) |
 | `assets/img/` | Illustrations generated with Canva, exported as WebP |
+| `assets/img/people/` | Travellers cut from the region map, one per community, shown in the region and get-involved sections |
 | `docs/DESIGN.md` | Research notes and design decisions |
 | `experiments/` | Earlier explorations, not used by the site |
 
